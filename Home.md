@@ -10,3 +10,10 @@ go get ...
 
 Send the env in Makefile:
 'go env' to find the GOPATH and GOROOT.
+
+If have private go package, adding this:
+.netrc file set up that go get ca authentication.
+
+AND DO following: (otherwise, will hit the error to check at  https://sum.golang.org/lookup/gitlab.com/myorganisa...)
+export GOPRIVATE=gitlab.<company>.com
+
