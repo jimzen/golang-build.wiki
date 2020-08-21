@@ -17,3 +17,8 @@ If have private go package, adding this:
 AND DO following: (otherwise, will hit the error to check at  https://sum.golang.org/lookup/gitlab.com/myorganisa...)
 export GOPRIVATE=gitlab.<company>.com
 
+So something as this:
+GOPATH=/home/jimzen/go
+GOROOT=/usr/local/go
+GOPRIVATE=gitlab.zne.net
+GO_PATH=/home/jimzen/go
